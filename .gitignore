@@ -1,0 +1,32 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Kompilatfiler
+x64/
+Debug/
+Release/
+*.obj
+*.exe
+*.pdb
+*.ipch
+*.aps
+*.ncb
+*.log
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Andra temporära filer
+*.tmp
+*.log
+*.tlog
+*.idb
+*.VC.db
+*.VC.opendb
