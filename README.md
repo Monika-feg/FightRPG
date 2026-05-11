@@ -113,5 +113,3 @@ FightRPG/
 Made by [Monika-feg](https://github.com/Monika-feg)
 
 ---
-
-*A school project built with C++ and SFML*
